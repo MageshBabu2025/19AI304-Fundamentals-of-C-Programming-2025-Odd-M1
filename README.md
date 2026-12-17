@@ -1,4 +1,4 @@
-<img width="1917" height="1020" alt="image" src="https://github.com/user-attachments/assets/f8865bfd-8bc7-4c52-9884-633ba5ae29b0" /># 19AI304-Fundamentals-of-C-Programming-2025-Odd-M1
+# 19AI304-Fundamentals-of-C-Programming-2025-Odd-M1
 # IAPR-1- Module 1 - FoC
 ## 1. Implementation of basic C programs using Literals,Consonants, Variables, Data types.
 ## 2. Implementation of different categories of operators.
